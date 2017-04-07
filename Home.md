@@ -1,5 +1,7 @@
 Project DeActive Directory Object Model Library (About 7 years start from 2010), which will help you to manage Active Directory easily! Enjoy it!
 
+# [Getting Start](https://github.com/landpy/ActiveDirectory/wiki/Getting-Start)
+
 > I have started my biz! http://fewbox.com (I am the architect in Lenovo and BoostSolutions and was senior engineer, function reviewer, scrum master in previous corporation and have rich experience so I think I can provide the useful product to our clients)
 > Any suggestion please feel free to let me know(marketing@fewbox.com)! And you can also donate me [Paypal Donate](https://www.paypal.me/fewbox). Thx a lot! E.G:
 
