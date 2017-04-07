@@ -9,7 +9,7 @@ You can manage the Active Directory object with Active Record pattern, forget hu
 And you can also use the code to generate the filter to get the AD object search result, all the code is clear and simple. 
 
 ***Note: With the "using" you will dispose the no management resource easily.***
-## [For more information plz click here visit the "Getting Start"](https://github.com/landpy/ActiveDirectory/wiki/Getting-Start)
+## [For more information plz click here to visit the "Getting Start"](https://github.com/landpy/ActiveDirectory/wiki/Getting-Start)
 E.G: Update a user AD object.
 
     using (var userObject = UserObject.FindOneByCN(this.ADOperator, “pangxiaoliang”))``
