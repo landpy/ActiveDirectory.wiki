@@ -1,7 +1,7 @@
 Project DeActive Directory Object Model Library (About 7 years start from 2010), which will help you to manage Active Directory easily! Enjoy it!
 
 > I have started my biz! http://fewbox.com (I am the architect in Lenovo and BoostSolutions and was senior engineer, function reviewer, scrum master in previous corporation and have rich experience so I think I can provide the useful product to our clients)
-> Any suggestion please feel free to let me know(marketing@fewbox.com)! And you can also donate me ( [Donate](https://www.paypal.me/fewbox) ). Thx a lot! E.G:
+> Any suggestion please feel free to let me know(marketing@fewbox.com)! And you can also donate me (<a href="https://www.paypal.me/fewbox" target="_blank">Paypal Donate</a>). Thx a lot! E.G:
 
 You can manage the Active Directory object with Active Record pattern, forget hundreds of the AD attribute names and AD attribute const values, forget all the details of the Active Directory just need to manage the AD with Object.
 And you can also use the code to generate the filter to get the AD object search result, all the code is clear and simple. 
