@@ -1,7 +1,8 @@
 About 7 years history start from 2010 (https://landpyactivedirectory.codeplex.com/), which will help you to manage Active Directory easily! 
 This library has been used in **Lenovo**, **Tempursealy**, **Sony**, **BoostSolutions** and other corporations. Enjoy it!
 
-> I have started my biz! http://fewbox.com (I am the architect in Lenovo and BoostSolutions and was senior engineer, function reviewer, scrum master in previous corporation and have rich experience so I think I can provide the useful product to our clients)
+> I have started my biz! [http://fewbox.com](http://fewbox.com) (I am the architect in Lenovo and BoostSolutions and was senior engineer, function reviewer, scrum master in previous corporation and have rich experience so I think I can provide the useful product to our clients)
+![FewBox](http://www.fewbox.com/images/chicActiveDirectory.png)
 > Any suggestion please feel free to let me know(marketing@fewbox.com)! And you can also donate me. Thx a lot!
 > ## ![Paypal](https://www.paypalobjects.com/digitalassets/c/website/logo/full-text/pp_fc_hl.svg) [Donate](https://www.paypal.me/fewbox) 
 
